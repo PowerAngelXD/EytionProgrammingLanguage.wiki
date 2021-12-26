@@ -24,7 +24,7 @@ eshell是在Eytion以调试状态运行或者在发行状态中使用`-shell`命
 ### `eycommand`
 描述一个EshellCommand
 **成员：**
-|参数名|类型|描述|
+|成员名|类型|描述|
 |:--:|:--:|:--:|
 |**`toggle`**|`int`|用于切换EshellCommand状态|
 |**`_cond`**|`string`|指定该命令触发的条件|
